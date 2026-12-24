@@ -1,0 +1,45 @@
+2 üretici, 10 tüketici var.
+A pisti 5 bataryalık, kilidi R1
+B pisti 5 bataryalık, kilidi R2
+Uçuşlar başladı, 60 saniye sürecek...
+
+Süre bitti, dronelar 60 saniye çalıştı.
+
+Üretilen: 1198 batarya
+Tüketilen: 1198 batarya (0 pistte, 0 elde kaldı)
+  Kayıp batarya yok, numaraların toplamı da aynı (718201)
+Verim: saniyede 20.0 üretim, 20.0 tüketim
+Bir batarya ortalama 2.00 kere pist değiştirdi
+CPU kullanımı: %0.4 (tek çekirdek)
+
+A pisti (5 bataryalık)
+  2396 batarya kondu, 2396 batarya alındı
+  bir batarya ortalama 0.03 ms bekledi
+  pistte ortalama 0.00 batarya vardı (Little formülü ile 0.00)
+  R1 kilidi 4792 kere alındı, 510 tanesinde beklendi (%10.6), en çok 1 kişi sıradaydı
+
+B pisti (5 bataryalık)
+  1198 batarya kondu, 1198 batarya alındı
+  bir batarya ortalama 0.04 ms bekledi
+  pistte ortalama 0.00 batarya vardı (Little formülü ile 0.00)
+  R2 kilidi 2396 kere alındı, 305 tanesinde beklendi (%12.7), en çok 1 kişi sıradaydı
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1              0                0              1       1  (%0.0)
+  P2              0                0              1       1  (%0.0)
+  C1              0            54013              2   54016  (%90.0)
+  C2              0            54013              2   54015  (%90.0)
+  C3              0            58046              1   58047  (%96.7)
+  C4              0            58048              1   58049  (%96.7)
+  C5              0            58047              1   58048  (%96.7)
+  C6              0            58049              1   58049  (%96.7)
+  C7              0            58059              1   58060  (%96.8)
+  C8              0            58062              1   58063  (%96.8)
+  C9              0            54030              1   54031  (%90.1)
+  C10             0            54031              2   54032  (%90.1)
+Ortalama bekleme: yer için 0.00 ms, batarya için 157.04 ms, kilit için 0.002 ms
+
+Kilitlenme olmadı.
+
+Uçuş kaydı: kayitlar/5_dongu.log

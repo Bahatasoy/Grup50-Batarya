@@ -1,0 +1,47 @@
+2 üretici, 8 tüketici var.
+A pisti 5 bataryalık, kilidi R1
+B pisti 5 bataryalık, kilidi R2
+Uçuşlar başladı, 10 saniye sürecek...
+
+Kilitlenme oldu (1.20 sn): C1 -> B pistinde yer -> C3 -> A pistinde yer -> C1
+  bloke olanlar: P2 C1 C2 C3 C4 C5 C6 C7 C8
+  kimsede bırakılacak kilit yok, çözülemedi
+
+Süre bitti, dronelar 10 saniye çalıştı.
+
+Üretilen: 20 batarya
+Tüketilen: 0 batarya (10 pistte, 10 elde kaldı)
+  Kayıp batarya yok, numaraların toplamı da aynı (210)
+Verim: saniyede 2.0 üretim, 0.0 tüketim
+CPU kullanımı: %0.2 (tek çekirdek)
+
+A pisti (5 bataryalık)
+  188 batarya kondu, 183 batarya alındı
+  bir batarya ortalama 18.53 ms bekledi
+  pistte ortalama 4.86 batarya vardı (Little formülü ile 0.34)
+  R1 kilidi 371 kere alındı, 42 tanesinde beklendi (%11.3), en çok 2 kişi sıradaydı
+
+B pisti (5 bataryalık)
+  181 batarya kondu, 176 batarya alındı
+  bir batarya ortalama 4.43 ms bekledi
+  pistte ortalama 4.58 batarya vardı (Little formülü ile 0.08)
+  R2 kilidi 357 kere alındı, 32 tanesinde beklendi (%9.0), en çok 1 kişi sıradaydı
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1           8999                0              0    8999  (%90.0)
+  P2           9001                0              0    9001  (%90.0)
+  C1           8935              150              0    9085  (%90.9)
+  C2           8926              150              0    9077  (%90.8)
+  C3           9240              432              0    9672  (%96.7)
+  C4           9231              472              0    9703  (%97.0)
+  C5           9282              452              0    9734  (%97.3)
+  C6           9253              472              0    9725  (%97.3)
+  C7           9254              463              0    9716  (%97.2)
+  C8           9245              472              0    9717  (%97.2)
+Ortalama bekleme: yer için 247.60 ms, batarya için 8.53 ms, kilit için 0.002 ms
+
+Kilitlenme sayısı: 1 (dakikada 6)
+  hakem ortalama 134 ms içinde fark etti
+
+Uçuş kaydı: kayitlar/7_tuketen_yok.log

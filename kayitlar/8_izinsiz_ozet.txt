@@ -1,0 +1,34 @@
+Kilitler kapalı, sonuçlar yanlış çıkabilir.
+4 üretici, 4 tüketici var.
+A pisti 5 bataryalık, kilidi R1
+Uçuşlar başladı, 3 saniye sürecek...
+
+Süre bitti, dronelar 3 saniye çalıştı.
+
+Üretilen: 216123 batarya
+Tüketilen: 216120 batarya (3 pistte, 0 elde kaldı)
+  Sayı tutuyor ama numaraların toplamı tutmuyor! (23354683626 / 23354674667)
+  Piste 50389 kere aynı anda iki kişi dokundu!
+Verim: saniyede 72034.2 üretim, 72033.2 tüketim
+CPU kullanımı: %80.8 (tek çekirdek)
+
+A pisti (5 bataryalık)
+  216102 batarya kondu, 216102 batarya alındı
+  bir batarya ortalama 0.04 ms bekledi
+  pistte ortalama 1.93 batarya vardı (Little formülü ile 2.59)
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1             46                0              0      46  (%1.5)
+  P2             47                0              0      47  (%1.6)
+  P3             47                0              0      47  (%1.6)
+  P4             45                0              0      45  (%1.5)
+  C1              0               48              0      48  (%1.6)
+  C2              0               47              0      47  (%1.6)
+  C3              0               50              0      50  (%1.7)
+  C4              0               46              0      46  (%1.5)
+Ortalama bekleme: yer için 0.00 ms, batarya için 0.00 ms, kilit için 0.000 ms
+
+Kilitlenme olmadı.
+
+Uçuş kaydı: kayitlar/8_izinsiz.log

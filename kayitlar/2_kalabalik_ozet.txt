@@ -1,0 +1,45 @@
+10 üretici, 10 tüketici var.
+A pisti 20 bataryalık, kilidi R1
+Uçuşlar başladı, 60 saniye sürecek...
+
+Süre bitti, dronelar 60 saniye çalıştı.
+
+Üretilen: 59540 batarya
+Tüketilen: 59540 batarya (0 pistte, 0 elde kaldı)
+  Kayıp batarya yok, numaraların toplamı da aynı (1772535570)
+Verim: saniyede 992.3 üretim, 992.3 tüketim
+CPU kullanımı: %3.7 (tek çekirdek)
+
+A pisti (20 bataryalık)
+  59540 batarya kondu, 59540 batarya alındı
+  bir batarya ortalama 0.59 ms bekledi
+  pistte ortalama 0.58 batarya vardı (Little formülü ile 0.58)
+  R1 kilidi 119080 kere alındı, 3054 tanesinde beklendi (%2.6), en çok 8 kişi sıradaydı
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1              0                0              8       8  (%0.0)
+  P2              0                0              6       6  (%0.0)
+  P3              0                0              9       9  (%0.0)
+  P4              0                0             10      10  (%0.0)
+  P5              0                0              9       9  (%0.0)
+  P6              0                0              9       9  (%0.0)
+  P7              0                0             11      11  (%0.0)
+  P8              0                0             11      11  (%0.0)
+  P9              0                0              8       8  (%0.0)
+  P10             0                0              9       9  (%0.0)
+  C1              0               24              6      30  (%0.1)
+  C2              0               18              7      25  (%0.0)
+  C3              0               21              6      27  (%0.0)
+  C4              0               19              5      24  (%0.0)
+  C5              0               19              5      24  (%0.0)
+  C6              0               23              5      28  (%0.0)
+  C7              0               18              5      23  (%0.0)
+  C8              0               19              5      24  (%0.0)
+  C9              0               18              5      23  (%0.0)
+  C10             0               19              6      25  (%0.0)
+Ortalama bekleme: yer için 0.00 ms, batarya için 0.00 ms, kilit için 0.001 ms
+
+Kilitlenme olmadı.
+
+Uçuş kaydı: kayitlar/2_kalabalik.log

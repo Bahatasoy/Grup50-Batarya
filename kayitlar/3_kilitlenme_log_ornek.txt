@@ -1,0 +1,300 @@
+    10.063  P1    1 numaralı bataryayı üretti
+    10.108  P1    R1 kilidini aldı
+    10.117  P2    2 numaralı bataryayı üretti
+    10.129  P3    3 numaralı bataryayı üretti
+    10.134  P3    R2 kilidini aldı
+    10.141  P4    4 numaralı bataryayı üretti
+   100.278  hakem KİLİTLENME 1: P1 -> R2 -> P3 -> R1 -> P1
+   100.287  hakem bloke olanlar: P1 P2 P3 P4 C1 C2 C3 C4 C5
+   100.312  hakem P1 kilidini bırakacak
+   100.314  hakem çekişme var, R1 kilidini 2 kişi bekliyor
+   100.315  hakem çekişme var, R2 kilidini 2 kişi bekliyor
+   100.374  P1    R1 kilidini bıraktı
+   100.393  P2    R1 kilidini aldı
+   100.398  P2    2 numaralı bataryayı A pistine koydu (1/5)
+   100.400  P2    R1 kilidini bıraktı
+   100.410  P3    R1 kilidini aldı
+   100.413  P3    3 numaralı bataryayı B pistine koydu (1/5)
+   100.414  P3    R1 kilidini bıraktı
+   100.415  P3    R2 kilidini bıraktı
+   100.419  C1    R1 kilidini aldı
+   100.430  P4    R2 kilidini aldı
+   100.433  P4    4 numaralı bataryayı B pistine koydu (2/5)
+   100.435  P4    R2 kilidini bıraktı
+   100.442  C4    R2 kilidini aldı
+   100.446  C4    3 numaralı bataryayı B pistinden aldı (1/5)
+   100.447  C4    R2 kilidini bıraktı
+   100.455  C5    R2 kilidini aldı
+   100.457  C5    4 numaralı bataryayı B pistinden aldı (0/5)
+   100.458  C5    R2 kilidini bıraktı
+   102.481  C1    R2 kilidini aldı
+   102.483  C1    2 numaralı bataryayı A pistinden aldı (0/5)
+   102.485  C1    R2 kilidini bıraktı
+   102.486  C1    R1 kilidini bıraktı
+   104.449  P1    R1 kilidini aldı
+   106.508  P1    R2 kilidini aldı
+   106.510  P1    1 numaralı bataryayı A pistine koydu (1/5)
+   106.510  P1    R2 kilidini bıraktı
+   106.511  P1    R1 kilidini bıraktı
+   106.522  C2    R1 kilidini aldı
+   106.526  C2    1 numaralı bataryayı A pistinden aldı (0/5)
+   106.528  C2    R1 kilidini bıraktı
+   110.468  P2    5 numaralı bataryayı üretti
+   110.470  P2    R1 kilidini aldı
+   110.471  P2    5 numaralı bataryayı A pistine koydu (1/5)
+   110.471  P2    R1 kilidini bıraktı
+   110.479  P3    6 numaralı bataryayı üretti
+   110.485  P3    R2 kilidini aldı
+   110.487  C3    R1 kilidini aldı
+   110.490  C3    5 numaralı bataryayı A pistinden aldı (0/5)
+   110.491  C3    R1 kilidini bıraktı
+   110.498  P4    7 numaralı bataryayı üretti
+   110.504  C4    3 numaralı bataryayı tüketti
+   110.519  C5    4 numaralı bataryayı tüketti
+   112.543  P3    R1 kilidini aldı
+   112.544  P3    6 numaralı bataryayı B pistine koydu (1/5)
+   112.548  P3    R1 kilidini bıraktı
+   112.548  P3    R2 kilidini bıraktı
+   112.551  C1    2 numaralı bataryayı tüketti
+   112.557  P4    R2 kilidini aldı
+   112.559  P4    7 numaralı bataryayı B pistine koydu (2/5)
+   112.560  P4    R2 kilidini bıraktı
+   112.567  C4    R2 kilidini aldı
+   112.569  C4    6 numaralı bataryayı B pistinden aldı (1/5)
+   112.569  C4    R2 kilidini bıraktı
+   112.576  C5    R2 kilidini aldı
+   112.577  C5    7 numaralı bataryayı B pistinden aldı (0/5)
+   112.578  C5    R2 kilidini bıraktı
+   116.568  P1    8 numaralı bataryayı üretti
+   116.570  P1    R1 kilidini aldı
+   116.585  C2    1 numaralı bataryayı tüketti
+   118.627  P1    R2 kilidini aldı
+   118.628  P1    8 numaralı bataryayı A pistine koydu (1/5)
+   118.629  P1    R2 kilidini bıraktı
+   118.629  P1    R1 kilidini bıraktı
+   118.643  C1    R1 kilidini aldı
+   120.529  P2    9 numaralı bataryayı üretti
+   120.547  C3    5 numaralı bataryayı tüketti
+   120.700  C1    R2 kilidini aldı
+   120.701  C1    8 numaralı bataryayı A pistinden aldı (0/5)
+   120.702  C1    R2 kilidini bıraktı
+   120.703  C1    R1 kilidini bıraktı
+   120.710  P2    R1 kilidini aldı
+   120.711  P2    9 numaralı bataryayı A pistine koydu (1/5)
+   120.712  P2    R1 kilidini bıraktı
+   120.724  C2    R1 kilidini aldı
+   120.728  C2    9 numaralı bataryayı A pistinden aldı (0/5)
+   120.730  C2    R1 kilidini bıraktı
+   122.608  P3    10 numaralı bataryayı üretti
+   122.610  P3    R2 kilidini aldı
+   122.664  C5    7 numaralı bataryayı tüketti
+   122.685  C4    6 numaralı bataryayı tüketti
+   122.709  P4    11 numaralı bataryayı üretti
+   124.714  P3    R1 kilidini aldı
+   124.717  P3    10 numaralı bataryayı B pistine koydu (1/5)
+   124.718  P3    R1 kilidini bıraktı
+   124.718  P3    R2 kilidini bıraktı
+   124.727  C5    R2 kilidini aldı
+   124.729  C5    10 numaralı bataryayı B pistinden aldı (0/5)
+   124.730  C5    R2 kilidini bıraktı
+   124.758  P4    R2 kilidini aldı
+   124.763  P4    11 numaralı bataryayı B pistine koydu (1/5)
+   124.765  P4    R2 kilidini bıraktı
+   124.778  C4    R2 kilidini aldı
+   124.782  C4    11 numaralı bataryayı B pistinden aldı (0/5)
+   124.783  C4    R2 kilidini bıraktı
+   128.690  P1    12 numaralı bataryayı üretti
+   128.693  P1    R1 kilidini aldı
+   130.756  P2    13 numaralı bataryayı üretti
+   130.763  P1    R2 kilidini aldı
+   130.768  P1    12 numaralı bataryayı A pistine koydu (1/5)
+   130.769  P1    R2 kilidini bıraktı
+   130.770  P1    R1 kilidini bıraktı
+   130.772  C1    8 numaralı bataryayı tüketti
+   130.775  C1    R1 kilidini aldı
+   130.786  C2    9 numaralı bataryayı tüketti
+   132.832  C1    R2 kilidini aldı
+   132.834  C1    12 numaralı bataryayı A pistinden aldı (0/5)
+   132.835  C1    R2 kilidini bıraktı
+   132.836  C1    R1 kilidini bıraktı
+   132.840  P2    R1 kilidini aldı
+   132.842  P2    13 numaralı bataryayı A pistine koydu (1/5)
+   132.843  P2    R1 kilidini bıraktı
+   132.847  C3    R1 kilidini aldı
+   132.848  C3    13 numaralı bataryayı A pistinden aldı (0/5)
+   132.849  C3    R1 kilidini bıraktı
+   134.779  P3    14 numaralı bataryayı üretti
+   134.780  P3    R2 kilidini aldı
+   134.787  C5    10 numaralı bataryayı tüketti
+   134.870  P4    15 numaralı bataryayı üretti
+   134.891  C4    11 numaralı bataryayı tüketti
+   136.838  P3    R1 kilidini aldı
+   136.840  P3    14 numaralı bataryayı B pistine koydu (1/5)
+   136.841  P3    R1 kilidini bıraktı
+   136.841  P3    R2 kilidini bıraktı
+   136.847  P4    R2 kilidini aldı
+   136.849  P4    15 numaralı bataryayı B pistine koydu (2/5)
+   136.850  P4    R2 kilidini bıraktı
+   136.851  C5    R2 kilidini aldı
+   136.853  C5    14 numaralı bataryayı B pistinden aldı (1/5)
+   136.854  C5    R2 kilidini bıraktı
+   136.874  C4    R2 kilidini aldı
+   136.876  C4    15 numaralı bataryayı B pistinden aldı (0/5)
+   136.877  C4    R2 kilidini bıraktı
+   140.831  P1    16 numaralı bataryayı üretti
+   140.833  P1    R1 kilidini aldı
+   142.892  P1    R2 kilidini aldı
+   142.895  P1    16 numaralı bataryayı A pistine koydu (1/5)
+   142.896  C1    12 numaralı bataryayı tüketti
+   142.901  P2    17 numaralı bataryayı üretti
+   142.904  P1    R2 kilidini bıraktı
+   142.906  P1    R1 kilidini bıraktı
+   142.912  C3    13 numaralı bataryayı tüketti
+   142.924  P2    R1 kilidini aldı
+   142.926  P2    17 numaralı bataryayı A pistine koydu (2/5)
+   142.927  P2    R1 kilidini bıraktı
+   142.934  C3    R1 kilidini aldı
+   142.936  C3    16 numaralı bataryayı A pistinden aldı (1/5)
+   142.937  C3    R1 kilidini bıraktı
+   142.944  C1    R1 kilidini aldı
+   145.001  C1    R2 kilidini aldı
+   145.003  C1    17 numaralı bataryayı A pistinden aldı (0/5)
+   145.004  C1    R2 kilidini bıraktı
+   145.005  C1    R1 kilidini bıraktı
+   146.903  P3    18 numaralı bataryayı üretti
+   146.906  P3    R2 kilidini aldı
+   146.911  P4    19 numaralı bataryayı üretti
+   146.915  C5    14 numaralı bataryayı tüketti
+   146.933  C4    15 numaralı bataryayı tüketti
+   148.965  P3    R1 kilidini aldı
+   148.966  P3    18 numaralı bataryayı B pistine koydu (1/5)
+   148.967  P3    R1 kilidini bıraktı
+   148.968  P3    R2 kilidini bıraktı
+   148.976  P4    R2 kilidini aldı
+   148.978  P4    19 numaralı bataryayı B pistine koydu (2/5)
+   148.979  P4    R2 kilidini bıraktı
+   148.983  C5    R2 kilidini aldı
+   148.984  C5    18 numaralı bataryayı B pistinden aldı (1/5)
+   149.058  C5    R2 kilidini bıraktı
+   149.066  C4    R2 kilidini aldı
+   149.068  C4    19 numaralı bataryayı B pistinden aldı (0/5)
+   149.070  C4    R2 kilidini bıraktı
+   152.968  P1    20 numaralı bataryayı üretti
+   152.970  P1    R1 kilidini aldı
+   152.987  P2    21 numaralı bataryayı üretti
+   152.999  C3    16 numaralı bataryayı tüketti
+   155.024  P1    R2 kilidini aldı
+   155.025  P1    20 numaralı bataryayı A pistine koydu (1/5)
+   155.026  P1    R2 kilidini bıraktı
+   155.026  P1    R1 kilidini bıraktı
+   155.033  P2    R1 kilidini aldı
+   155.035  P2    21 numaralı bataryayı A pistine koydu (2/5)
+   155.036  P2    R1 kilidini bıraktı
+   155.040  C2    R1 kilidini aldı
+   155.041  C2    20 numaralı bataryayı A pistinden aldı (1/5)
+   155.042  C2    R1 kilidini bıraktı
+   155.045  C3    R1 kilidini aldı
+   155.046  C3    21 numaralı bataryayı A pistinden aldı (0/5)
+   155.047  C3    R1 kilidini bıraktı
+   155.061  C1    17 numaralı bataryayı tüketti
+   159.029  P3    22 numaralı bataryayı üretti
+   159.031  P3    R2 kilidini aldı
+   159.041  P4    23 numaralı bataryayı üretti
+   159.119  C5    18 numaralı bataryayı tüketti
+   159.132  C4    19 numaralı bataryayı tüketti
+   161.060  P3    R1 kilidini aldı
+   161.061  P3    22 numaralı bataryayı B pistine koydu (1/5)
+   161.062  P3    R1 kilidini bıraktı
+   161.063  P3    R2 kilidini bıraktı
+   161.071  P4    R2 kilidini aldı
+   161.073  P4    23 numaralı bataryayı B pistine koydu (2/5)
+   161.075  P4    R2 kilidini bıraktı
+   161.084  C4    R2 kilidini aldı
+   161.087  C4    22 numaralı bataryayı B pistinden aldı (1/5)
+   161.088  C4    R2 kilidini bıraktı
+   161.096  C5    R2 kilidini aldı
+   161.098  C5    23 numaralı bataryayı B pistinden aldı (0/5)
+   161.099  C5    R2 kilidini bıraktı
+   165.059  C2    20 numaralı bataryayı tüketti
+   165.066  P2    24 numaralı bataryayı üretti
+   165.071  P1    25 numaralı bataryayı üretti
+   165.076  C3    21 numaralı bataryayı tüketti
+   165.082  P2    R1 kilidini aldı
+   165.084  P2    24 numaralı bataryayı A pistine koydu (1/5)
+   165.085  P2    R1 kilidini bıraktı
+   165.092  P1    R1 kilidini aldı
+   167.153  P1    R2 kilidini aldı
+   167.155  P1    25 numaralı bataryayı A pistine koydu (2/5)
+   167.156  P1    R2 kilidini bıraktı
+   167.157  P1    R1 kilidini bıraktı
+   167.170  C1    R1 kilidini aldı
+   169.231  C1    R2 kilidini aldı
+   169.233  C1    24 numaralı bataryayı A pistinden aldı (1/5)
+   169.234  C1    R2 kilidini bıraktı
+   169.235  C1    R1 kilidini bıraktı
+   169.243  C2    R1 kilidini aldı
+   169.244  C2    25 numaralı bataryayı A pistinden aldı (0/5)
+   169.245  C2    R1 kilidini bıraktı
+   171.123  P3    26 numaralı bataryayı üretti
+   171.124  P3    R2 kilidini aldı
+   171.136  P4    27 numaralı bataryayı üretti
+   171.155  C4    22 numaralı bataryayı tüketti
+   171.160  C5    23 numaralı bataryayı tüketti
+   173.181  P3    R1 kilidini aldı
+   173.183  P3    26 numaralı bataryayı B pistine koydu (1/5)
+   173.184  P3    R1 kilidini bıraktı
+   173.184  P3    R2 kilidini bıraktı
+   173.190  C4    R2 kilidini aldı
+   173.191  C4    26 numaralı bataryayı B pistinden aldı (0/5)
+   173.192  C4    R2 kilidini bıraktı
+   173.196  P4    R2 kilidini aldı
+   173.197  P4    27 numaralı bataryayı B pistine koydu (1/5)
+   173.198  P4    R2 kilidini bıraktı
+   173.208  C5    R2 kilidini aldı
+   173.210  C5    27 numaralı bataryayı B pistinden aldı (0/5)
+   173.211  C5    R2 kilidini bıraktı
+   175.144  P2    28 numaralı bataryayı üretti
+   175.147  P2    R1 kilidini aldı
+   175.148  P2    28 numaralı bataryayı A pistine koydu (1/5)
+   175.148  P2    R1 kilidini bıraktı
+   175.158  C3    R1 kilidini aldı
+   175.161  C3    28 numaralı bataryayı A pistinden aldı (0/5)
+   175.162  C3    R1 kilidini bıraktı
+   177.216  P1    29 numaralı bataryayı üretti
+   177.219  P1    R1 kilidini aldı
+   179.277  P1    R2 kilidini aldı
+   179.280  P1    29 numaralı bataryayı A pistine koydu (1/5)
+   179.313  P1    R2 kilidini bıraktı
+   179.314  P1    R1 kilidini bıraktı
+   179.319  C1    24 numaralı bataryayı tüketti
+   179.324  C1    R1 kilidini aldı
+   179.327  C2    25 numaralı bataryayı tüketti
+   181.380  C1    R2 kilidini aldı
+   181.382  C1    29 numaralı bataryayı A pistinden aldı (0/5)
+   181.382  C1    R2 kilidini bıraktı
+   181.383  C1    R1 kilidini bıraktı
+   183.245  P3    30 numaralı bataryayı üretti
+   183.246  P3    R2 kilidini aldı
+   183.250  C4    26 numaralı bataryayı tüketti
+   183.259  P4    31 numaralı bataryayı üretti
+   183.269  C5    27 numaralı bataryayı tüketti
+   185.206  P2    32 numaralı bataryayı üretti
+   185.208  P2    R1 kilidini aldı
+   185.209  P2    32 numaralı bataryayı A pistine koydu (1/5)
+   185.210  P2    R1 kilidini bıraktı
+   185.217  C2    R1 kilidini aldı
+   185.220  C3    28 numaralı bataryayı tüketti
+   185.227  C2    32 numaralı bataryayı A pistinden aldı (0/5)
+   185.229  C2    R1 kilidini bıraktı
+   185.302  P3    R1 kilidini aldı
+   185.303  P3    30 numaralı bataryayı B pistine koydu (1/5)
+   185.304  P3    R1 kilidini bıraktı
+   185.304  P3    R2 kilidini bıraktı
+   185.311  P4    R2 kilidini aldı
+   185.313  P4    31 numaralı bataryayı B pistine koydu (2/5)
+   185.313  P4    R2 kilidini bıraktı
+   185.318  C4    R2 kilidini aldı
+   185.319  C4    30 numaralı bataryayı B pistinden aldı (1/5)
+   185.320  C4    R2 kilidini bıraktı
+   185.321  C5    R2 kilidini aldı
+   185.322  C5    31 numaralı bataryayı B pistinden aldı (0/5)

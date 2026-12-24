@@ -1,0 +1,59 @@
+4 üretici, 5 tüketici var.
+A pisti 5 bataryalık, kilidi R1
+B pisti 5 bataryalık, kilidi R2
+Uçuşlar başladı, 60 saniye sürecek...
+
+Kilitlenme oldu (0.10 sn): P1 -> R2 -> P3 -> R1 -> P1
+  bloke olanlar: P1 P2 P3 P4 C1 C2 C3 C4 C5
+  çözmek için P1 kilidini bırakıyor
+
+Kilitlenme oldu (1.20 sn): C1 -> R2 -> P3 -> R1 -> C1
+  bloke olanlar: P1 P2 P3 P4 C1
+  çözmek için C1 kilidini bırakıyor
+
+Kilitlenme oldu (1.30 sn): P1 -> R2 -> P3 -> R1 -> P1
+  bloke olanlar: P1 P2 P3 P4
+  çözmek için P3 kilidini bırakıyor
+
+Bundan sonraki kilitlenmeler sadece uçuş kaydına yazılacak.
+
+Süre bitti, dronelar 60 saniye çalıştı.
+
+Üretilen: 13394 batarya
+Tüketilen: 13392 batarya (1 pistte, 1 elde kaldı)
+  Kayıp batarya yok, numaraların toplamı da aynı (89706315)
+Verim: saniyede 223.2 üretim, 223.2 tüketim
+CPU kullanımı: %2.2 (tek çekirdek)
+
+A pisti (5 bataryalık)
+  6740 batarya kondu, 6740 batarya alındı
+  bir batarya ortalama 3.30 ms bekledi
+  pistte ortalama 0.47 batarya vardı (Little formülü ile 0.37)
+  R1 kilidi 16836 kere alındı, 4915 tanesinde beklendi (%29.2), en çok 4 kişi sıradaydı
+
+B pisti (5 bataryalık)
+  6653 batarya kondu, 6652 batarya alındı
+  bir batarya ortalama 1.27 ms bekledi
+  pistte ortalama 0.15 batarya vardı (Little formülü ile 0.14)
+  R2 kilidi 18822 kere alındı, 4914 tanesinde beklendi (%26.1), en çok 3 kişi sıradaydı
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1              0                0          19920   19920  (%33.2)
+  P2              0                0          24309   24309  (%40.5)
+  P3              0                0          20560   20560  (%34.3)
+  P4              0                0          24678   24678  (%41.1)
+  C1              0            19390          12917   32307  (%53.8)
+  C2              0            35386           1799   37185  (%62.0)
+  C3              0            35250           1664   36915  (%61.5)
+  C4              0            24270           2000   26270  (%43.8)
+  C5              0            24561           1861   26422  (%44.0)
+Ortalama bekleme: yer için 0.00 ms, batarya için 10.37 ms, kilit için 3.077 ms
+
+Kilitlenme sayısı: 288 (dakikada 288)
+  hakem ortalama 71 ms içinde fark etti
+  P1 94 kere kilidini bıraktı
+  P3 97 kere kilidini bıraktı
+  C1 97 kere kilidini bıraktı
+
+Uçuş kaydı: kayitlar/3_kilitlenme.log

@@ -1,0 +1,29 @@
+2 üretici, 2 tüketici var.
+A pisti 6 bataryalık, kilidi R1
+Uçuşlar başladı, 60 saniye sürecek...
+
+Süre bitti, dronelar 60 saniye çalıştı.
+
+Üretilen: 11903 batarya
+Tüketilen: 11903 batarya (0 pistte, 0 elde kaldı)
+  Kayıp batarya yok, numaraların toplamı da aynı (70846656)
+Verim: saniyede 198.4 üretim, 198.4 tüketim
+CPU kullanımı: %0.9 (tek çekirdek)
+
+A pisti (6 bataryalık)
+  11903 batarya kondu, 11903 batarya alındı
+  bir batarya ortalama 0.58 ms bekledi
+  pistte ortalama 0.12 batarya vardı (Little formülü ile 0.11)
+  R1 kilidi 23806 kere alındı, 102 tanesinde beklendi (%0.4), en çok 1 kişi sıradaydı
+
+Bloke kalma süreleri (ms)
+        yer bekledi  batarya bekledi  kilit bekledi  toplam
+  P1              0                0              1       1  (%0.0)
+  P2              0                0              1       1  (%0.0)
+  C1              0               26              0      26  (%0.0)
+  C2              0               22              0      23  (%0.0)
+Ortalama bekleme: yer için 0.00 ms, batarya için 0.00 ms, kilit için 0.000 ms
+
+Kilitlenme olmadı.
+
+Uçuş kaydı: kayitlar/1_sakin.log
