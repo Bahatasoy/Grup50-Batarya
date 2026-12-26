@@ -21,13 +21,17 @@ int main(int argc, char *argv[])
 
     if (argc < 2)
         hata_ver("ayar dosyasını yazmadınız. Örnek: ./batarya planlar/1_sakin.txt");
-    // kilitler olmasa ne olurdu diye görmek için
-    if (argc == 3 && strcmp(argv[2], "izinsiz") == 0) {
-        izinsiz = 1;
-        printf("Kilitler kapalı, sonuçlar yanlış çıkabilir.\n");
+    // plan dosyasından sonra yazılan seçenekler, ikisi birlikte de olabilir
+    for (int i = 2; i < argc; i++) {
+        if (strcmp(argv[i], "izinsiz") == 0)
+            izinsiz = 1;    // kilitler olmasa ne olurdu diye görmek için
+        else if (strcmp(argv[i], "canli") == 0)
+            canli = 1;
+        else
+            hata_ver("'%s' diye bir seçenek yok. Seçenekler: canli, izinsiz", argv[i]);
     }
-    if (argc == 3 && strcmp(argv[2], "canli") == 0)
-        canli = 1;
+    if (izinsiz)
+        printf("Kilitler kapalı, sonuçlar yanlış çıkabilir.\n");
 
     setvbuf(stdout, NULL, _IOLBF, 0);   // tee ile dosyaya yazarken geç gelmesin
     plan_oku(argv[1]);
