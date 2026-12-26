@@ -23,6 +23,14 @@ satırını koyduk.
 Buradaki her # bir batarya, noktalar boş yer. 9_yavas'ta süreler uzun, takip
 etmesi kolay. Kilitlenmeyi görmek için 3_kilitlenme ile de açılabilir.
 
+Kilitler olmasaydı ne olurdu diye görmek için `izinsiz` yazın. Bu durumda
+bataryalar kaybolabilir, sondaki özet bunu gösterir:
+
+    ./batarya planlar/8_izinsiz.txt izinsiz
+
+İki seçenek birlikte de yazılabilir. Yanlış yazılan seçenekte program hata
+verip kapanır.
+
 `planlar` klasöründe uçuş planları, yani ayar dosyaları var. Ödevdeki yazım
 aynen geçerli, biz sadece şunu ekledik:
 
