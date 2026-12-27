@@ -213,7 +213,7 @@ static void eksik_var_mi(void)
         if (g->kaynak == NULL && g->hedef == NULL)
             hata_ver("%s hiçbir tampona bağlanmamış", g->ad);
 
-        // ödevdeki örnek dosyada da C3'ün süresi yazmıyor
+        // süresi yazılmayan görevli hata vermesin, varsayılan süreyi alsın
         if (g->sure == -1) {
             g->sure = VARSAYILAN_SURE;
             printf("%s için süre yazılmamış, %d ms kabul edildi.\n", g->ad, g->sure);
